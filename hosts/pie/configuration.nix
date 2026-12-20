@@ -12,6 +12,7 @@
   system.primaryUser = "systematic";
   system.defaults.dock.persistent-apps = [
     "/Users/systematic/Applications/Home Manager Apps/Firefox.app"
+    "/Users/systematic/Applications/Home Manager Apps/LibreWolf.app"
     "/Users/systematic/Applications/Home Manager Apps/Ghostty.app"
     "/Users/systematic/Applications/Home Manager Apps/Zed.app"
     "/Users/systematic/Applications/Home Manager Apps/Obsidian.app"
