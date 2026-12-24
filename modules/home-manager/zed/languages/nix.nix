@@ -8,20 +8,12 @@
     ];
 
     userSettings = {
-      "languages" = {
-        "Nix" = {
-          "language_servers" = ["nil" "!nixd"];
-        };
+      languages.Nix = {
+        language_servers = ["nil" "!nixd"];
       };
 
-      "lsp" = {
-        "nil" = {
-          "initialization_options" = {
-            "formatting" = {
-              "command" = ["alejandra" "--quiet" "--"];
-            };
-          };
-        };
+      lsp.nil = {
+        initialization_options.formatting.command = ["alejandra" "--quiet" "--"];
       };
     };
   };
