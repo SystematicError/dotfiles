@@ -99,7 +99,6 @@
         "md.obsidian.Obsidian.desktop"
         "tutanota-desktop.desktop"
         "vesktop.desktop"
-        "spotify.desktop"
         "org.keepassxc.KeePassXC.desktop"
       ];
       disabled-extensions = [];

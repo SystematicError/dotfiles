@@ -24,9 +24,7 @@
     ../../../../modules/home-manager/git.nix
     ../../../../modules/home-manager/librewolf.nix
     ../../../../modules/home-manager/nix-utils.nix
-    ../../../../modules/home-manager/spicetify.nix
     ../../../../modules/home-manager/starship.nix
-    # ../../../../modules/home-manager/syncthing.nix
     ../../../../modules/home-manager/zed
     ../../../../modules/home-manager/zsh.nix
   ];

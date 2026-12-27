@@ -18,8 +18,9 @@
     "/Users/systematic/Applications/Home Manager Apps/Obsidian.app"
     "/Applications/Tuta Mail.app"
     "/Users/systematic/Applications/Home Manager Apps/Vesktop.app"
-    "/Users/systematic/Applications/Home Manager Apps/Spotify.app"
+    "/Applications/ytm-rs.app"
     "/Users/systematic/Applications/Home Manager Apps/KeePassXC.app"
+    "/Applications/Synctrain.app"
   ];
 
   nixpkgs.hostPlatform = "aarch64-darwin";
