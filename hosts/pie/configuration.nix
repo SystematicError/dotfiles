@@ -7,6 +7,8 @@
     ../../modules/darwin/keyboard.nix
   ];
 
+  networking.hostName = "pie";
+
   security.pam.services.sudo_local.touchIdAuth = true;
 
   system.primaryUser = "systematic";
